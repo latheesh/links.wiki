@@ -5,4 +5,6 @@ https://www.youtube.com/watch?v=RJpbuqsoLPo
 http://www.baeldung.com/get-user-in-spring-security
 https://dzone.com/articles/rest-api-error-handling-with-spring-boot
 https://git-scm.com/book/en/v2/Git-Branching-Branch-Management
-https://youtu.be/hck-UtTBNIw  Getting Started With Docker and Java 
+https://youtu.be/hck-UtTBNIw  Getting Started With Docker and Java
+https://dzone.com/articles/conference-report-java-day-istanbul-2018
+https://services.github.com/on-demand/resources/
