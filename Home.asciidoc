@@ -2,3 +2,7 @@ Welcome to the links wiki!
 
 developer.okta.com/blog/2018/09/25/spring-webflux-websockets-react
 https://www.youtube.com/watch?v=RJpbuqsoLPo
+http://www.baeldung.com/get-user-in-spring-security
+https://dzone.com/articles/rest-api-error-handling-with-spring-boot
+https://git-scm.com/book/en/v2/Git-Branching-Branch-Management
+https://youtu.be/hck-UtTBNIw  Getting Started With Docker and Java 
