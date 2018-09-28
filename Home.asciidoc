@@ -9,3 +9,4 @@ https://youtu.be/hck-UtTBNIw  Getting Started With Docker and Java
 https://dzone.com/articles/conference-report-java-day-istanbul-2018
 https://services.github.com/on-demand/resources/
 https://developer.okta.com/blog/2018/07/30/10-ways-to-secure-spring-boot
+https://developer.okta.com/blog/2018/06/08/add-authentication-to-any-web-page-in-10-minutes
