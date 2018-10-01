@@ -11,3 +11,4 @@ https://services.github.com/on-demand/resources/
 https://developer.okta.com/blog/2018/07/30/10-ways-to-secure-spring-boot
 https://developer.okta.com/blog/2018/06/08/add-authentication-to-any-web-page-in-10-minutes
 https://developer.okta.com/blog/2018/03/16/build-react-native-authentication-oauth-2
+https://javarevisited.blogspot.com/2018/04/how-to-find-k-missing-numbers-in-array-java.html?utm_source=feedburner&utm_medium=email&utm_campaign=Feed:+Javarevisited+(javarevisited)
