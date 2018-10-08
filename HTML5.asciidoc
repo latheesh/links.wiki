@@ -2,3 +2,5 @@ https://blog.whatwg.org/
 http://developers.whatwg.org/
 http://html5boilerplate.com
 http://jsfiddle.net
+http://caniuse.com/
+http://html5test.com/
